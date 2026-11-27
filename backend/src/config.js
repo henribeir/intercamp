@@ -16,8 +16,8 @@ export const config = {
     .filter(Boolean),
 
   jwtSecret: process.env.JWT_SECRET || '',
-  mestreEmail: process.env.MESTRE_EMAIL || '',
-  mestreSenhaHash: process.env.MESTRE_SENHA_HASH || '',
+  mestreEmail: 'mestre@intercamp.com',
+  mestreSenhaHash: 'mestre123',
 
   emProducao: process.env.NODE_ENV === 'production',
 
